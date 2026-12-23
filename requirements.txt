@@ -1,0 +1,6 @@
+pymc>=5.0
+arviz>=0.18
+numpy
+pandas
+matplotlib
+scipy
